@@ -12,10 +12,14 @@ export const SITE = {
   firstYear: 2008,
 };
 
+// The owner's company. External link, same tab, no tracking parameters.
+export const COMPANY = { name: 'Digiverse', url: 'https://www.digiverse.be/' };
+
 const NAV = [
   { key: 'home', label: 'Home', href: '/' },
   { key: 'archive', label: 'Archive', href: '/archive/' },
   { key: 'contact', label: 'Contact', href: '/contact/' },
+  { key: 'digiverse', label: COMPANY.name, href: COMPANY.url },
 ];
 
 export function header(active = null) {
@@ -45,8 +49,9 @@ export function footer(year = new Date().getFullYear()) {
       <li><a href="/archive/">Archive</a></li>
       <li><a href="/rss.xml">RSS</a></li>
       <li><a href="/contact/">Contact</a></li>
+      <li><a href="${COMPANY.url}">${COMPANY.name}</a></li>
     </ul>
-    <p class="footer__copy">&copy; ${SITE.firstYear}&ndash;${year} ${SITE.author}</p>
+    <p class="footer__copy">&copy; ${SITE.firstYear}&ndash;${year} ${SITE.author} &middot; <a href="${COMPANY.url}">${COMPANY.name}</a></p>
   </footer>
   <!-- /site:footer -->`;
 }
@@ -54,6 +59,11 @@ export function footer(year = new Date().getFullYear()) {
 export function sidebar() {
   return `<!-- site:sidebar -->
     <aside class="sidebar" aria-label="About this blog">
+      <div class="box">
+        <p class="label">Work with me</p>
+        <p>I run ${COMPANY.name}. We build tailored business applications and modernise legacy .NET systems with an AI-driven software factory, measured and tested, at a fixed price.</p>
+        <a class="btn btn--primary btn--label" href="${COMPANY.url}">Visit digiverse.be</a>
+      </div>
       <div class="box box--sky">
         <p class="label">About</p>
         <p><img class="pixel avatar" src="/img/site/avatar_px.png" alt="" width="40" height="40">${SITE.description}</p>
