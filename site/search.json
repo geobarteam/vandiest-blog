@@ -1,5 +1,15 @@
 [
  {
+  "title": "What actually makes a coding-agent harness cheaper and better",
+  "url": "/post/2026/11/25/what-makes-a-coding-agent-harness-cheaper-and-better/",
+  "date": "2026-11-25",
+  "description": "I ran 19 controlled experiments on my Claude Code harness. The build cost fell 67% and the tests got stronger. What worked, what did nothing, and the numbers.",
+  "tags": [
+   "AI development",
+   "Testing"
+  ]
+ },
+ {
   "title": "Plans are worthless, but planning is everything",
   "url": "/post/2026/11/14/plans-are-worthless-but-planning-is-everything/",
   "date": "2026-11-14",
