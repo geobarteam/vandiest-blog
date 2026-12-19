@@ -53,6 +53,7 @@ export function footer(year = new Date().getFullYear()) {
     </ul>
     <p class="footer__copy">&copy; ${SITE.firstYear}&ndash;${year} ${SITE.author} &middot; <a href="${COMPANY.url}">${COMPANY.name}</a></p>
   </footer>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3a806527dce849a89a46072789d5baca"}'></script><!-- End Cloudflare Web Analytics -->
   <!-- /site:footer -->`;
 }
 
