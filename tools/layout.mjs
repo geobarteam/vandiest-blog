@@ -35,6 +35,7 @@ export function header(active = null) {
       <ul class="nav__links">
         ${links}
         <li><a class="nav__link nav__link--cta" href="/rss.xml">RSS</a></li>
+        <li><a class="nav__link" href="https://zyggy.org">Zyggy</a></li>
       </ul>
     </nav>
   </header>
@@ -51,6 +52,7 @@ export function footer(year = new Date().getFullYear()) {
       <li><a href="/contact/">Contact</a></li>
       <li><a href="${COMPANY.url}">${COMPANY.name}</a></li>
     </ul>
+    <p class="footer__copy">Zyggy, my AI assistant for development teams: <a href="https://zyggy.org">zyggy.org</a></p>
     <p class="footer__copy">&copy; ${SITE.firstYear}&ndash;${year} ${SITE.author} &middot; <a href="${COMPANY.url}">${COMPANY.name}</a></p>
   </footer>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3a806527dce849a89a46072789d5baca"}'></script><!-- End Cloudflare Web Analytics -->

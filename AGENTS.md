@@ -59,7 +59,7 @@ Run build, then check, before every commit. The build is deterministic: a second
 - Pixelify Sans for headings, Press Start 2P only for short UPPERCASE labels (9 to 10px), Nunito Sans for all running text, JetBrains Mono for code.
 - `sky` is the only interactive colour; `sun` is the one accent per region; `grass` and `berry` are status only.
 - Day and Night themes follow the reader's system setting.
-- The page must read well with CSS disabled. No tracking script, no framework.
+- The page must read well with CSS disabled. The only third-party script is the Cloudflare Web Analytics beacon in the shared footer (tools/layout.mjs); add no other tracking script. No framework.
 
 ## Voice
 
